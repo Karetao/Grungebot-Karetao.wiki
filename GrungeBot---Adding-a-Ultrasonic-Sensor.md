@@ -9,7 +9,7 @@ After you have plugged this in and hot-glue it down on the front of the Grungbot
 int triggerPin = 12;    //The arduino will SHOUT (go "ping") on pin 12 <br>
 int echoPin = 13;       //The arduino will Listen to the echo on pin 13 <br>
 long duration;          // create variable that will hold the time it takes between the ping and the echo being heard<br>
-long cm = 3000;         // create a variable for the distance result in cm and set it to 3000cm<br>
+long cm = 300;         // create a variable for the distance result in cm and set it to 300cm<br>
 
 
 

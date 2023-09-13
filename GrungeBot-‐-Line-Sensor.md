@@ -2,10 +2,10 @@ To add the line sensor we need to tap into power - the ground (-) and 5V (+) lin
 The signal is connected to pin14 (4th one along from the end).
 
 Code:
-<br>In the *settings.cpp* file we create a variable
+<br>In the *settings.cpp* file we create a variable<br>
 `//LineSensor`
 `int lineSensorPin =  9;`
-<br>And lower in the void setup() area we say what pin we are connecting to for getting the signal back   
+<br>And lower in the void setup() area we say what pin we are connecting to for getting the signal back<br> 
 `//LineSensor`
 `pinMode(lineSensorPin,INPUT);`
 

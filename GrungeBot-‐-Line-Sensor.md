@@ -10,4 +10,4 @@ And lower in the void setup() area we say what pin we are connecting to for gett
 `pinMode(lineSensorPin,INPUT);`
 
 
-![image](https://github.com/Karetao/Grungebot-Karetao/assets/8771603/0eeba3bb-c3d7-48b7-a31c-10fbb9f5825b)
+![GrungeBot-BasicLayout-1 1 (2)](https://github.com/Karetao/Grungebot-Karetao/assets/8771603/395ba478-c55d-441d-b9dd-405ed690340d)

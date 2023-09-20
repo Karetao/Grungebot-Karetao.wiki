@@ -1,7 +1,7 @@
-*Welcome to the Grungebot-Karetao wiki!*
-Over on the right you will see the different pages. Probably the most useful things to look at are the wiring diagrams.
+*Welcome to the Grungebot-Karetao wiki!*<br><br><br>
+Over on the right you will see the different pages. <br>Probably the most useful things to look at are the wiring diagrams.
 Down below, just for convenience is the pin diagram for the Arduino Nano. 
-
+<br><br><br>
 
 
 
